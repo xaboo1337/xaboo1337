@@ -9,11 +9,4 @@
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/xaboo1337">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=xaboo1337&cache_seconds=7200&layout=compact&theme=onedark&border_radius=10" alt="xaboo1337's GitHub Stats" />
-  </a>
-</p>
-
 
